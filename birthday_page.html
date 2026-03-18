@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Message</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Cursive', 'Comic Sans MS', sans-serif;
+      color: #fff;
+      text-align: center;
+      background: linear-gradient(45deg, #ffdde1, #ee9ca7, #ff758c, #ff7eb3);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      overflow: hidden;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+      z-index: 2;
+      position: relative;
+    }
+    .message {
+      font-size: 1.4em;
+      max-width: 80%;
+      line-height: 1.8;
+      z-index: 2;
+      position: relative;
+      background: rgba(0,0,0,0.3);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(45deg);
+      animation: float 10s linear infinite;
+    }
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+    .heart::after {
+      left: 10px;
+      top: 0;
+    }
+    @keyframes float {
+      0% {transform: translateY(100vh) rotate(45deg); opacity: 0;}
+      50% {opacity: 1;}
+      100% {transform: translateY(-10vh) rotate(45deg); opacity: 0;}
+    }
+    .sparkle {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 3s infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% {opacity: 0;}
+      50% {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <h1>My Dearest Bubu</h1>
+  <div class="message">
+    It has been seven beautiful months of us smiling, crying, quarrelling, and living our life together.  
+    In this time, we’ve faced storms and sunshine, yet hand in hand we’ve overcome everything with love and strength.  
+
+    Exactly one year ago, a timid, introverted boy came to meet you and wish you on your birthday, not knowing your real birthday was the very next day.  
+    But you said, <em>“You wished. That is more important than anything.”</em>  
+    That simple moment etched itself into my soul. I fell for you then, just as I had fallen for you four years ago, and I keep falling for you every single day now.  
+
+    Words will never be enough for a man who struggles to express the ocean of love and respect he carries for you.  
+    Yet, just as he tried one year ago, he tries again today—because his heart cannot stay silent.  
+    Please forgive his imperfections, for his love is perfect in its depth.  
+
+    He loves you more than the world itself, more than anything that exists.  
+    <strong>I LOVE YOU, BUBU.</strong>  
+    Once again, a very, very HAPPY BIRTHDAY, my dearest.  
+
+    With endless love, countless hugs, and infinite kisses—forever yours. 💖
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left:10%; animation-delay:0s;"></div>
+  <div class="heart" style="left:25%; animation-delay:2s;"></div>
+  <div class="heart" style="left:40%; animation-delay:4s;"></div>
+  <div class="heart" style="left:60%; animation-delay:6s;"></div>
+  <div class="heart" style="left:80%; animation-delay:8s;"></div>
+
+  <!-- Sparkles -->
+  <div class="sparkle" style="top:20%; left:15%; animation-delay:0s;"></div>
+  <div class="sparkle" style="top:40%; left:70%; animation-delay:1s;"></div>
+  <div class="sparkle" style="top:60%; left:30%; animation-delay:2s;"></div>
+  <div class="sparkle" style="top:80%; left:50%; animation-delay:3s;"></div>
+  <div class="sparkle" style="top:10%; left:80%; animation-delay:1.5s;"></div>
+</body>
+</html>
